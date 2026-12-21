@@ -1,31 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Deployment-ready sitemap: move to https://www.jilansoft.com/sitemap.xml at production deployment. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.jilansoft.com/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/services/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/industries/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/software-products/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/portfolio/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/about/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/contact/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/request-a-quote/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/request-a-demo/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/faq/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/blog/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/privacy-policy/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/terms-and-conditions/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/packages/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/media/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/services/shopify-ecommerce/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/services/website-development/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/services/custom-software-development/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/services/business-software/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/services/erp-business-management/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/services/odoo-erp/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://www.jilansoft.com/services/ecommerce-store-management/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/services/wordpress-development/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/services/landing-pages-business-websites/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/services/custom-software-development/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/services/business-software/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/services/erp-business-management-systems/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/services/odoo-erp/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/services/ecommerce-store-management/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/services/website-maintenance-support/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/services/ui-ux-design/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/industries/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/industries/cosmetics-beauty/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/industries/restaurants-cafes/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/industries/fashion-clothing/</loc><lastmod>2026-12-21</lastmod></url>
@@ -37,4 +26,16 @@
   <url><loc>https://www.jilansoft.com/industries/grocery-supermarkets/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/industries/retail-wholesale-distribution/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.jilansoft.com/industries/corporate-professional-services/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/software-products/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/packages/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/portfolio/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/media/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/about/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/contact/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/request-a-quote/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/request-a-demo/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/faq/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/blog/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/privacy-policy/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.jilansoft.com/terms/</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
