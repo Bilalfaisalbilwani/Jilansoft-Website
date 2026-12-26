@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<!-- Speed: logo and first hero image load first; other slides/cards load later -->
-<link rel="preload" as="image" href="assets/asset-1.webp" fetchpriority="high">
-<link rel="preload" as="image" href="assets/asset-2.webp" fetchpriority="high">
+<!-- Speed: images are assembled from assets-data-*.js (there are no files
+     under assets/ on this deployment). The first data file holds the logo,
+     hero image and industry cards, so it is preloaded first. -->
+<link rel="preload" as="script" href="/assets-data-1.js" fetchpriority="high">
 <script>
 /* Production clean-URL mode. On www.jilansoft.com (or when a known clean
    route such as /services/shopify-ecommerce/ is opened directly) the router
@@ -89,8 +90,8 @@
      existing events then flow (contact/quote/demo form handoffs,
      start_project_click, whatsapp_click, phone_click, email_click,
      demo_request_click) with no personal data. Do not invent an ID. -->
-<link rel="icon" type="image/webp" href="assets/asset-1.webp">
-<link rel="apple-touch-icon" href="assets/asset-3.png">
+<link rel="icon" type="image/webp" href="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-href="assets/asset-1.webp">
+<link rel="apple-touch-icon" href="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-href="assets/asset-3.png">
 <title>Jilansoft — Websites, E-commerce &amp; Business Software | Est. 2009</title>
 <meta name="description" content="Jilansoft, established in 2009, builds websites, e-commerce stores, custom software and business systems for 11 industries. Start your project or request a demo.">
 <meta property="og:type" content="website">
@@ -945,7 +946,7 @@ pre,code{max-width:100%;overflow-x:auto}
 <header>
   <div class="wrap header-in">
     <a class="brand" href="#/" aria-label="Jilansoft — home">
-      <img class="logo-img" src="assets/asset-1.webp" alt="Jilansoft official logo" width="54" height="54" loading="eager" fetchpriority="high" decoding="async">
+      <img class="logo-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-1.webp" alt="Jilansoft official logo" width="54" height="54" loading="eager" fetchpriority="high" decoding="async">
       <span><span class="brand-name">Jilansoft</span><br><span class="brand-sub">Established 2009</span></span>
     </a>
     <nav class="main" aria-label="Main navigation">
@@ -1015,7 +1016,7 @@ pre,code{max-width:100%;overflow-x:auto}
     </div>
     <div class="hero-media">
       <div class="hero-frame">
-        <img id="heroImg" fetchpriority="high" src="assets/asset-2.webp" alt="Empty modern corporate boardroom with a long meeting table and city views" width="1199" height="671" decoding="async">
+        <img id="heroImg" fetchpriority="high" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-2.webp" alt="Empty modern corporate boardroom with a long meeting table and city views" width="1199" height="671" decoding="async">
       </div>
       <span class="hero-badge">Established 2009</span>
       <div class="hero-chip"><strong id="heroChipTitle">Jilansoft</strong><span id="heroChipSub">Web · E-commerce · Software · Support</span></div>
@@ -1033,47 +1034,47 @@ pre,code{max-width:100%;overflow-x:auto}
     </div>
     <div class="industries-grid" id="industriesGrid">
       <a class="ind-card" href="#/industries/cosmetics-beauty" aria-label="Cosmetics, Beauty &amp; Fragrance — explore solutions">
-        <span class="ind-media"><img src="assets/asset-4.webp" alt="Black and gold perfume bottle against flowing gold ribbons" width="1200" height="800" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-4.webp" alt="Black and gold perfume bottle against flowing gold ribbons" width="1200" height="800" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Cosmetics, Beauty &amp; Fragrance</h3><p>Online stores and brand websites for cosmetics, beauty, perfume and attar ranges — presented to match your brand.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/restaurants-cafes" aria-label="Restaurants &amp; Cafés — explore solutions">
-        <span class="ind-media"><img src="assets/asset-5.webp" alt="Warm modern restaurant interior with wooden tables and pendant lighting" width="1000" height="655" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-5.webp" alt="Warm modern restaurant interior with wooden tables and pendant lighting" width="1000" height="655" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Restaurants &amp; Cafés</h3><p>Menus, ambience and reservation enquiries in a welcoming, mobile-first website.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/fashion-clothing" aria-label="Fashion &amp; Clothing — explore solutions">
-        <span class="ind-media"><img src="assets/asset-6.webp" alt="Fashion clothing rails inside a bright clothing store" width="800" height="800" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-6.webp" alt="Fashion clothing rails inside a bright clothing store" width="800" height="800" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Fashion &amp; Clothing</h3><p>Shopify and custom stores with variants, collections and mobile shopping done properly.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/furniture-home-decor" aria-label="Furniture &amp; Home Décor — explore solutions">
-        <span class="ind-media"><img src="assets/asset-7.webp" alt="Modern living room with sofa, lamps and home décor" width="700" height="467" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-7.webp" alt="Modern living room with sofa, lamps and home décor" width="700" height="467" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Furniture &amp; Home Décor</h3><p>Catalogues and stores that give furniture space, detail and room context.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/education-schools" aria-label="Education &amp; Schools — explore solutions">
-        <span class="ind-media"><img src="assets/asset-8.webp" alt="Bright empty school classroom with desks, blue chairs and a smart board" width="1200" height="750" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-8.webp" alt="Bright empty school classroom with desks, blue chairs and a smart board" width="1200" height="750" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Education &amp; Schools</h3><p>Trustworthy school websites plus management software with confirmed fee management.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/healthcare-clinics" aria-label="Healthcare &amp; Clinics — explore solutions">
-        <span class="ind-media"><img src="assets/asset-9.webp" alt="Clean, modern clinic interior with a welcoming reception area" width="1013" height="675" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-9.webp" alt="Clean, modern clinic interior with a welcoming reception area" width="1013" height="675" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Healthcare &amp; Clinics</h3><p>Calm, credible clinic websites and hospital management software for larger facilities.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/real-estate" aria-label="Real Estate — explore solutions">
-        <span class="ind-media"><img src="assets/asset-10.webp" alt="Modern house exterior with landscaped garden in daylight" width="1200" height="675" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-10.webp" alt="Modern house exterior with landscaped garden in daylight" width="1200" height="675" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Real Estate</h3><p>Listing websites and project pages built to generate serious enquiries.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/electronics-gadgets" aria-label="Electronics &amp; Gadgets — explore solutions">
-        <span class="ind-media"><img src="assets/asset-11.webp" alt="Smartphones and electronic gadgets displayed in a technology store" width="1080" height="608" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-11.webp" alt="Smartphones and electronic gadgets displayed in a technology store" width="1080" height="608" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Electronics &amp; Gadgets</h3><p>Catalogues and stores with clear specifications for confident buying.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/grocery-supermarkets" aria-label="Grocery &amp; Supermarkets — explore solutions">
-        <span class="ind-media"><img src="assets/asset-12.webp" alt="Well-stocked grocery supermarket aisle with colourful products" width="1000" height="563" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-12.webp" alt="Well-stocked grocery supermarket aisle with colourful products" width="1000" height="563" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Grocery &amp; Supermarkets</h3><p>Storefronts and ordering experiences organised by aisle and everyday essentials.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/retail-wholesale-distribution" aria-label="Retail, Wholesale &amp; Distribution — explore solutions">
-        <span class="ind-media"><img src="assets/asset-13.webp" alt="Warehouse shelving stocked for retail and wholesale distribution" width="1096" height="731" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-13.webp" alt="Warehouse shelving stocked for retail and wholesale distribution" width="1096" height="731" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Retail, Wholesale &amp; Distribution</h3><p>Stores, catalogues and connected systems for retail and wholesale trade.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/corporate-professional-services" aria-label="Corporate &amp; Professional Services — explore solutions">
-        <span class="ind-media"><img src="assets/asset-2.webp" alt="Empty modern corporate boardroom with a long meeting table and city views" width="1199" height="671" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-2.webp" alt="Empty modern corporate boardroom with a long meeting table and city views" width="1199" height="671" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Corporate &amp; Professional Services</h3><p>Corporate websites and tailored systems that present expertise credibly.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
     </div>
@@ -1209,7 +1210,7 @@ pre,code{max-width:100%;overflow-x:auto}
     <div class="portfolio-grid">
       <article class="concept">
         <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>concept — fashion e-commerce store</span></div>
-        <img src="assets/asset-6.webp" alt="Concept design preview: fashion clothing displayed in a bright retail store" loading="lazy" width="800" height="800" decoding="async">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-6.webp" alt="Concept design preview: fashion clothing displayed in a bright retail store" loading="lazy" width="800" height="800" decoding="async">
         <div class="concept-body">
           <span class="label">Concept Design</span>
           <h3>Fashion E-commerce Concept</h3>
@@ -1219,7 +1220,7 @@ pre,code{max-width:100%;overflow-x:auto}
       </article>
       <article class="concept">
         <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>concept — restaurant website</span></div>
-        <img src="assets/asset-5.webp" alt="Concept design preview: warm modern restaurant interior with wooden tables" loading="lazy" width="1000" height="655" decoding="async">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-5.webp" alt="Concept design preview: warm modern restaurant interior with wooden tables" loading="lazy" width="1000" height="655" decoding="async">
         <div class="concept-body">
           <span class="label">Concept Design</span>
           <h3>Restaurant Website Concept</h3>
@@ -1229,7 +1230,7 @@ pre,code{max-width:100%;overflow-x:auto}
       </article>
       <article class="concept">
         <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>concept — corporate website</span></div>
-        <img src="assets/asset-2.webp" alt="Concept design preview: empty modern corporate boardroom with city views" loading="lazy" width="1199" height="671" decoding="async">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-2.webp" alt="Concept design preview: empty modern corporate boardroom with city views" loading="lazy" width="1199" height="671" decoding="async">
         <div class="concept-body">
           <span class="label">Concept Design</span>
           <h3>Corporate Website Concept</h3>
@@ -1503,7 +1504,7 @@ pre,code{max-width:100%;overflow-x:auto}
         <div class="portfolio-grid demo-grid">
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-14.webp" alt="Homepage screenshot of the NOOR Perfumes &amp; Attars premium perfume and attar demo concept store" loading="lazy" width="1200" height="640" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-14.webp" alt="Homepage screenshot of the NOOR Perfumes &amp; Attars premium perfume and attar demo concept store" loading="lazy" width="1200" height="640" decoding="async">
             <span class="label demo">Live Demo Concept</span>
           </div>
           <p class="demo-name-strip">NOOR Perfumes &amp; Attars</p>
@@ -1520,7 +1521,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-15.webp" alt="Homepage screenshot of the Zaiqa House restaurant and café demo concept website" loading="lazy" width="1200" height="640" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-15.webp" alt="Homepage screenshot of the Zaiqa House restaurant and café demo concept website" loading="lazy" width="1200" height="640" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">Zaiqa House</p>
@@ -1537,7 +1538,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-16.webp" alt="Homepage screenshot of the Rivaaj fashion and clothing demo concept store" loading="lazy" width="1200" height="640" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-16.webp" alt="Homepage screenshot of the Rivaaj fashion and clothing demo concept store" loading="lazy" width="1200" height="640" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">Rivaaj</p>
@@ -1554,7 +1555,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-17.webp" alt="Homepage screenshot of the Haven &amp; Oak furniture and home décor demo concept store" loading="lazy" width="1200" height="640" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-17.webp" alt="Homepage screenshot of the Haven &amp; Oak furniture and home décor demo concept store" loading="lazy" width="1200" height="640" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">Haven &amp; Oak</p>
@@ -1571,7 +1572,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-18.webp" alt="Homepage screenshot of the Northgate Academy education and schools demo concept website" loading="lazy" width="1200" height="640" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-18.webp" alt="Homepage screenshot of the Northgate Academy education and schools demo concept website" loading="lazy" width="1200" height="640" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">Northgate Academy</p>
@@ -1588,7 +1589,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-19.webp" alt="Homepage screenshot of the NovaCare Clinic healthcare demo concept website" loading="lazy" width="1200" height="640" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-19.webp" alt="Homepage screenshot of the NovaCare Clinic healthcare demo concept website" loading="lazy" width="1200" height="640" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">NovaCare Clinic</p>
@@ -1605,7 +1606,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-20.webp" alt="Homepage screenshot of the Skyline Estates real estate demo concept website" loading="lazy" width="1200" height="640" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-20.webp" alt="Homepage screenshot of the Skyline Estates real estate demo concept website" loading="lazy" width="1200" height="640" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">Skyline Estates</p>
@@ -1622,7 +1623,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-21.webp" alt="Homepage screenshot of the VoltEdge electronics and gadgets demo concept store" loading="lazy" width="1200" height="640" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-21.webp" alt="Homepage screenshot of the VoltEdge electronics and gadgets demo concept store" loading="lazy" width="1200" height="640" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">VoltEdge</p>
@@ -1639,7 +1640,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-22.webp" alt="Homepage screenshot of the FreshBasket grocery and supermarkets demo concept store" loading="lazy" width="1200" height="640" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-22.webp" alt="Homepage screenshot of the FreshBasket grocery and supermarkets demo concept store" loading="lazy" width="1200" height="640" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">FreshBasket</p>
@@ -1656,7 +1657,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-23.webp" alt="Homepage screenshot of the TradeNest Wholesale retail and distribution demo concept store" loading="lazy" width="1200" height="640" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-23.webp" alt="Homepage screenshot of the TradeNest Wholesale retail and distribution demo concept store" loading="lazy" width="1200" height="640" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">TradeNest Wholesale</p>
@@ -1673,7 +1674,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-24.webp" alt="Homepage screenshot of the Meridian Corporate professional services demo concept website" loading="lazy" width="1200" height="640" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-24.webp" alt="Homepage screenshot of the Meridian Corporate professional services demo concept website" loading="lazy" width="1200" height="640" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">Meridian Corporate</p>
@@ -1690,7 +1691,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-25.webp" alt="Interactive Portfolio Website demo concept homepage for a software and technology company with service pages and project showcases" loading="lazy" width="1100" height="586" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-25.webp" alt="Interactive Portfolio Website demo concept homepage for a software and technology company with service pages and project showcases" loading="lazy" width="1100" height="586" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">Interactive Portfolio Website</p>
@@ -1705,7 +1706,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-26.webp" alt="Foodora Cafe restaurant website demo concept screens — homepage hero, digital menu and table reservation" loading="lazy" width="1100" height="586" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-26.webp" alt="Foodora Cafe restaurant website demo concept screens — homepage hero, digital menu and table reservation" loading="lazy" width="1100" height="586" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">Foodora Cafe</p>
@@ -1721,7 +1722,7 @@ pre,code{max-width:100%;overflow-x:auto}
         </article>
         <article class="concept demo-card" data-kind="demo">
           <div class="demo-thumb">
-            <img src="assets/asset-27.webp" alt="Shoes e-commerce website demo concept screens — sneaker store homepage, product listing and enquiry form" loading="lazy" width="1100" height="586" decoding="async">
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-27.webp" alt="Shoes e-commerce website demo concept screens — sneaker store homepage, product listing and enquiry form" loading="lazy" width="1100" height="586" decoding="async">
             <span class="label demo">Demo Concept</span>
           </div>
           <p class="demo-name-strip">Shoes Website</p>
@@ -2059,47 +2060,47 @@ pre,code{max-width:100%;overflow-x:auto}
     <p class="lead">All eleven of these industries have a live demo concept you can open from our <a href="#/portfolio"><strong>portfolio</strong></a> or from the industry page itself.</p></div>
     <div class="industries-grid">
       <a class="ind-card" href="#/industries/cosmetics-beauty" aria-label="Cosmetics, Beauty &amp; Fragrance — explore solutions">
-        <span class="ind-media"><img src="assets/asset-4.webp" alt="Black and gold perfume bottle against flowing gold ribbons" width="1200" height="800" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-4.webp" alt="Black and gold perfume bottle against flowing gold ribbons" width="1200" height="800" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Cosmetics, Beauty &amp; Fragrance</h3><p>Online stores and brand websites for cosmetics, beauty, perfume and attar ranges — presented to match your brand.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/restaurants-cafes" aria-label="Restaurants &amp; Cafés — explore solutions">
-        <span class="ind-media"><img src="assets/asset-5.webp" alt="Warm modern restaurant interior with wooden tables and pendant lighting" width="1000" height="655" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-5.webp" alt="Warm modern restaurant interior with wooden tables and pendant lighting" width="1000" height="655" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Restaurants &amp; Cafés</h3><p>Menus, ambience and reservation enquiries in a welcoming, mobile-first website.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/fashion-clothing" aria-label="Fashion &amp; Clothing — explore solutions">
-        <span class="ind-media"><img src="assets/asset-6.webp" alt="Fashion clothing rails inside a bright clothing store" width="800" height="800" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-6.webp" alt="Fashion clothing rails inside a bright clothing store" width="800" height="800" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Fashion &amp; Clothing</h3><p>Shopify and custom stores with variants, collections and mobile shopping done properly.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/furniture-home-decor" aria-label="Furniture &amp; Home Décor — explore solutions">
-        <span class="ind-media"><img src="assets/asset-7.webp" alt="Modern living room with sofa, lamps and home décor" width="700" height="467" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-7.webp" alt="Modern living room with sofa, lamps and home décor" width="700" height="467" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Furniture &amp; Home Décor</h3><p>Catalogues and stores that give furniture space, detail and room context.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/education-schools" aria-label="Education &amp; Schools — explore solutions">
-        <span class="ind-media"><img src="assets/asset-8.webp" alt="Bright empty school classroom with desks, blue chairs and a smart board" width="1200" height="750" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-8.webp" alt="Bright empty school classroom with desks, blue chairs and a smart board" width="1200" height="750" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Education &amp; Schools</h3><p>Trustworthy school websites plus management software with confirmed fee management.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/healthcare-clinics" aria-label="Healthcare &amp; Clinics — explore solutions">
-        <span class="ind-media"><img src="assets/asset-9.webp" alt="Clean, modern clinic interior with a welcoming reception area" width="1013" height="675" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-9.webp" alt="Clean, modern clinic interior with a welcoming reception area" width="1013" height="675" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Healthcare &amp; Clinics</h3><p>Calm, credible clinic websites and hospital management software for larger facilities.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/real-estate" aria-label="Real Estate — explore solutions">
-        <span class="ind-media"><img src="assets/asset-10.webp" alt="Modern house exterior with landscaped garden in daylight" width="1200" height="675" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-10.webp" alt="Modern house exterior with landscaped garden in daylight" width="1200" height="675" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Real Estate</h3><p>Listing websites and project pages built to generate serious enquiries.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/electronics-gadgets" aria-label="Electronics &amp; Gadgets — explore solutions">
-        <span class="ind-media"><img src="assets/asset-11.webp" alt="Smartphones and electronic gadgets displayed in a technology store" width="1080" height="608" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-11.webp" alt="Smartphones and electronic gadgets displayed in a technology store" width="1080" height="608" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Electronics &amp; Gadgets</h3><p>Catalogues and stores with clear specifications for confident buying.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/grocery-supermarkets" aria-label="Grocery &amp; Supermarkets — explore solutions">
-        <span class="ind-media"><img src="assets/asset-12.webp" alt="Well-stocked grocery supermarket aisle with colourful products" width="1000" height="563" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-12.webp" alt="Well-stocked grocery supermarket aisle with colourful products" width="1000" height="563" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Grocery &amp; Supermarkets</h3><p>Storefronts and ordering experiences organised by aisle and everyday essentials.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/retail-wholesale-distribution" aria-label="Retail, Wholesale &amp; Distribution — explore solutions">
-        <span class="ind-media"><img src="assets/asset-13.webp" alt="Warehouse shelving stocked for retail and wholesale distribution" width="1096" height="731" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-13.webp" alt="Warehouse shelving stocked for retail and wholesale distribution" width="1096" height="731" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Retail, Wholesale &amp; Distribution</h3><p>Stores, catalogues and connected systems for retail and wholesale trade.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
       <a class="ind-card" href="#/industries/corporate-professional-services" aria-label="Corporate &amp; Professional Services — explore solutions">
-        <span class="ind-media"><img src="assets/asset-2.webp" alt="Empty modern corporate boardroom with a long meeting table and city views" width="1199" height="671" loading="lazy" decoding="async"></span>
+        <span class="ind-media"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-2.webp" alt="Empty modern corporate boardroom with a long meeting table and city views" width="1199" height="671" loading="lazy" decoding="async"></span>
         <span class="ind-body"><h3>Corporate &amp; Professional Services</h3><p>Corporate websites and tailored systems that present expertise credibly.</p><span class="go">Explore solutions <span aria-hidden="true">→</span></span></span>
       </a>
     </div>
@@ -2125,10 +2126,10 @@ pre,code{max-width:100%;overflow-x:auto}
       <p style="margin-top:24px"><a class="btn btn-primary" href="#/request-a-demo?product=School%20Management%20Software">Request a Demo</a>
       <a class="text-link" style="margin-left:14px" href="#/industries/education-schools">Education &amp; Schools <span aria-hidden="true">→</span></a></p></div>
       <div>
-        <figure class="shot-main"><button type="button" class="shot-zoom" aria-label="View larger image: Fees Posting — School Management Software"><img src="assets/asset-28.webp" alt="School Management Software fees posting screen showing posted fee slips and vouchers" width="800" height="600" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Fees Posting — School Management Software</figcaption></figure>
+        <figure class="shot-main"><button type="button" class="shot-zoom" aria-label="View larger image: Fees Posting — School Management Software"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-28.webp" alt="School Management Software fees posting screen showing posted fee slips and vouchers" width="800" height="600" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Fees Posting — School Management Software</figcaption></figure>
         <div class="shot-grid two">
-          <figure><button type="button" class="shot-zoom" aria-label="View larger image: Subject Wise Results Summary — School Management Software"><img src="assets/asset-29.webp" alt="School Management Software subject-wise results summary and analysis screen" width="800" height="600" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Subject Wise Results Summary</figcaption></figure>
-          <figure><button type="button" class="shot-zoom" aria-label="View larger image: Daily Diary — School Management Software"><img src="assets/asset-30.webp" alt="School Management Software daily diary setup screen with class work and home work" width="800" height="600" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Daily Diary</figcaption></figure>
+          <figure><button type="button" class="shot-zoom" aria-label="View larger image: Subject Wise Results Summary — School Management Software"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-29.webp" alt="School Management Software subject-wise results summary and analysis screen" width="800" height="600" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Subject Wise Results Summary</figcaption></figure>
+          <figure><button type="button" class="shot-zoom" aria-label="View larger image: Daily Diary — School Management Software"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-30.webp" alt="School Management Software daily diary setup screen with class work and home work" width="800" height="600" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Daily Diary</figcaption></figure>
         </div>
       </div></article><article class="product-section product-wide">
       <div class="product-head">
@@ -2191,10 +2192,10 @@ pre,code{max-width:100%;overflow-x:auto}
       <p style="margin-top:24px"><a class="btn btn-primary" href="#/request-a-demo?product=Browser-Based%20Accounting%20Software">Request a Demo</a>
       <a class="text-link" style="margin-left:14px" href="#/packages">Packages &amp; Pricing <span aria-hidden="true">→</span></a></p></div>
       <div>
-        <figure class="shot-main"><button type="button" class="shot-zoom" aria-label="View larger image: Business Dashboard — Accounting Software"><img src="assets/asset-31.webp" alt="Browser-Based Accounting Software business dashboard with sales, receivables, payables and expenses" width="1361" height="589" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Business Dashboard — Accounting Software</figcaption></figure>
+        <figure class="shot-main"><button type="button" class="shot-zoom" aria-label="View larger image: Business Dashboard — Accounting Software"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-31.webp" alt="Browser-Based Accounting Software business dashboard with sales, receivables, payables and expenses" width="1361" height="589" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Business Dashboard — Accounting Software</figcaption></figure>
         <div class="shot-grid two">
-          <figure><button type="button" class="shot-zoom" aria-label="View larger image: Sales &amp; Invoice Management — Accounting Software"><img src="assets/asset-32.webp" alt="Browser-Based Accounting Software sale invoice screen with items, amounts and payment methods" width="1600" height="765" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Sales &amp; Invoice Management</figcaption></figure>
-          <figure><button type="button" class="shot-zoom" aria-label="View larger image: Trial Balance &amp; Financial Reports — Accounting Software"><img src="assets/asset-33.webp" alt="Browser-Based Accounting Software trial balance report with account titles, debit and credit balances" width="1600" height="768" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Trial Balance &amp; Financial Reports</figcaption></figure>
+          <figure><button type="button" class="shot-zoom" aria-label="View larger image: Sales &amp; Invoice Management — Accounting Software"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-32.webp" alt="Browser-Based Accounting Software sale invoice screen with items, amounts and payment methods" width="1600" height="765" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Sales &amp; Invoice Management</figcaption></figure>
+          <figure><button type="button" class="shot-zoom" aria-label="View larger image: Trial Balance &amp; Financial Reports — Accounting Software"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-33.webp" alt="Browser-Based Accounting Software trial balance report with account titles, debit and credit balances" width="1600" height="768" loading="lazy" decoding="async"><span class="shot-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></span></button><figcaption>Trial Balance &amp; Financial Reports</figcaption></figure>
         </div>
       </div></article>
     <div class="cta-band" style="margin-top:24px"><h2>See the software before you decide</h2>
@@ -2454,7 +2455,7 @@ pre,code{max-width:100%;overflow-x:auto}
     <div class="footer-grid">
       <div>
         <a class="brand" href="#/" aria-label="Jilansoft — home">
-          <img class="logo-img" src="assets/asset-1.webp" alt="Jilansoft official logo" width="54" height="54" loading="lazy" decoding="async">
+          <img class="logo-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-jilan-src="assets/asset-1.webp" alt="Jilansoft official logo" width="54" height="54" loading="lazy" decoding="async">
           <span><span class="brand-name">Jilansoft</span><br><span class="brand-sub">Established 2009</span></span>
         </a>
         <p class="footer-desc">From business software and ERP systems to websites and eCommerce stores, Jilansoft provides technology solutions tailored to your businesses.</p>
@@ -2844,7 +2845,7 @@ function render(i, announce){
     el("heroChipTitle").textContent = s.chip;
     el("heroChipSub").textContent = s.chipSub;
     var img = el("heroImg");
-    img.src = s.img; img.alt = s.alt; img.classList.remove("fading");
+    img.setAttribute("data-jilan-src", s.img); img.src = window.__jilanAsset ? window.__jilanAsset(s.img) : img.src; img.alt = s.alt; img.classList.remove("fading");
     el("heroText").classList.remove("out");
     var cta = el("heroCta"), cta2 = el("heroCta2");
     cta.href = s.enquiry ? "#/request-a-quote?industry=" + encodeURIComponent(s.enquiry) : "#/request-a-quote";
@@ -2852,7 +2853,7 @@ function render(i, announce){
     else { cta2.href = "#/industries"; cta2.textContent = "Explore Industries"; }
     el("slideCount").textContent = (idx+1) + " / " + SLIDES.length;
     if(announce){ el("slideLive").textContent = "Slide " + (idx+1) + " of " + SLIDES.length + ": " + s.industry; }
-    var next = new Image(); next.src = SLIDES[(idx+1)%SLIDES.length].img;
+    var next = new Image(); var nextImg = SLIDES[(idx+1)%SLIDES.length].img; var nextResolved = window.__jilanAsset ? window.__jilanAsset(nextImg) : nextImg; if(nextResolved !== nextImg){ next.src = nextResolved; }
   };
   if(reduced){ apply(); return; }
   el("heroText").classList.add("out");
@@ -2870,7 +2871,7 @@ function manual(i){ render(i, true); startAuto(); }
 /* Preload only the next hero slide when the browser is idle, so the first
    screen (logo + first slide) is never competing with the other 11. */
 (function(){
-  var preloadNext = function(){ var n = new Image(); n.src = SLIDES[1].img; };
+  var preloadNext = function(){ var n = new Image(); var r = window.__jilanAsset ? window.__jilanAsset(SLIDES[1].img) : SLIDES[1].img; if(r !== SLIDES[1].img){ n.src = r; } };
   if("requestIdleCallback" in window){ window.requestIdleCallback(preloadNext, {timeout:2000}); }
   else { window.addEventListener("load", function(){ window.setTimeout(preloadNext, 600); }); }
 })();
@@ -3315,7 +3316,7 @@ function showMediaSlide(i){
   var slide = slides[mediaGallery.index];
   var img = el("mediaGalleryImg");
   if(!img){ return; }
-  img.src = slide.src;
+  img.setAttribute("data-jilan-src", slide.src); img.src = window.__jilanAsset ? window.__jilanAsset(slide.src) : img.src;
   img.alt = slide.alt || "";
   img.title = slide.imgTitle || "";
   if(slide.width){ img.width = slide.width; }
@@ -3324,7 +3325,9 @@ function showMediaSlide(i){
   if(counter){ counter.textContent = (mediaGallery.index + 1) + " / " + n; }
   [mediaGallery.index + 1, mediaGallery.index - 1].forEach(function(j){
     var pre = new Image();
-    pre.src = slides[((j % n) + n) % n].src;
+    var preSrc = slides[((j % n) + n) % n].src;
+    var preResolved = window.__jilanAsset ? window.__jilanAsset(preSrc) : preSrc;
+    if(preResolved !== preSrc){ pre.src = preResolved; }
   });
 }
 function stepMediaSlide(dir){
@@ -3801,12 +3804,19 @@ route();
 <script>
 (function(){var T={"assets/asset-1.webp": 1, "assets/asset-2.webp": 1, "assets/asset-3.png": 1, "assets/asset-4.webp": 1, "assets/asset-5.webp": 1, "assets/asset-6.webp": 1, "assets/asset-7.webp": 1, "assets/asset-8.webp": 1, "assets/asset-9.webp": 1, "assets/asset-10.webp": 1, "assets/asset-11.webp": 1, "assets/asset-12.webp": 1, "assets/asset-13.webp": 1, "assets/asset-14.webp": 1, "assets/asset-15.webp": 1, "assets/asset-16.webp": 1, "assets/asset-17.webp": 1, "assets/asset-18.webp": 1, "assets/asset-19.webp": 1, "assets/asset-20.webp": 1, "assets/asset-21.webp": 1, "assets/asset-22.webp": 1, "assets/asset-23.webp": 1, "assets/asset-24.webp": 1, "assets/asset-25.webp": 1, "assets/asset-26.webp": 1, "assets/asset-27.webp": 1, "assets/asset-28.webp": 1, "assets/asset-29.webp": 1, "assets/asset-30.webp": 1, "assets/asset-31.webp": 1, "assets/asset-32.webp": 1, "assets/asset-33.webp": 1, "assets/asset-34.webp": 1, "assets/asset-35.webp": 1, "assets/asset-36.webp": 1, "assets/asset-37.webp": 1, "assets/asset-38.webp": 1, "assets/asset-39.webp": 1, "assets/asset-40.bin": 3, "assets/asset-41.webp": 1, "assets/asset-42.webp": 1, "assets/asset-43.webp": 1, "assets/asset-44.webp": 1, "assets/asset-45.webp": 1, "assets/asset-46.webp": 1, "assets/asset-47.webp": 1, "assets/asset-48.webp": 1, "assets/asset-49.webp": 1, "assets/asset-50.webp": 1, "assets/asset-51.webp": 1, "assets/asset-52.webp": 1, "assets/asset-53.webp": 1, "assets/asset-54.webp": 1, "assets/asset-55.webp": 1, "assets/asset-56.webp": 1, "assets/asset-57.webp": 1, "assets/asset-58.webp": 1, "assets/asset-59.webp": 1, "assets/asset-60.webp": 1, "assets/asset-61.webp": 1, "assets/asset-62.webp": 1, "assets/asset-63.webp": 1, "assets/asset-64.webp": 1, "assets/asset-65.webp": 1, "assets/asset-66.webp": 1, "assets/asset-67.webp": 1, "assets/asset-68.webp": 1, "assets/asset-69.webp": 1, "assets/asset-70.bin": 8, "assets/asset-71.webp": 1, "assets/asset-72.bin": 4, "assets/asset-73.webp": 1, "assets/asset-74.bin": 3, "assets/asset-75.webp": 1, "assets/asset-76.bin": 5, "assets/asset-77.webp": 1, "assets/asset-78.bin": 1, "assets/asset-79.webp": 1, "assets/asset-80.bin": 4, "assets/asset-81.webp": 1};var A={};
 function assemble(){var P=window.__JP__||{};Object.keys(T).forEach(function(k){if(A[k])return;var p=P[k];if(p&&p.length===T[k]&&p.every(function(x){return typeof x==="string";}))A[k]=p.join("");});}
-function fixEl(el){if(!el.getAttribute)return;['src','poster','href'].forEach(function(a){var v=el.getAttribute(a);if(v&&A[v])el.setAttribute(a,A[v]);});}
-function scan(root){assemble();if(root.querySelectorAll)root.querySelectorAll('img,video,source,link[rel="icon"]').forEach(fixEl);if(root.tagName)fixEl(root);}
+function fixEl(el){if(!el.getAttribute)return;['src','poster','href'].forEach(function(a){var cur=el.getAttribute(a);var v=(cur&&T[cur])?cur:el.getAttribute('data-jilan-'+a);if(v&&A[v]&&cur!==A[v])el.setAttribute(a,A[v]);});}
+function scan(root){assemble();if(root.querySelectorAll)root.querySelectorAll('img,video,source,link[rel="icon"],link[rel="apple-touch-icon"]').forEach(fixEl);if(root.tagName)fixEl(root);}
 window.__jilanFix=function(){scan(document);};
+window.__jilanAsset=function(p){assemble();return A[p]||p;};
 scan(document);
-new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='attributes'){assemble();fixEl(m.target);}m.addedNodes.forEach(function(n){if(n.nodeType===1)scan(n);});});}).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src','poster']});
+/* The assets-data-*.js files load async AFTER this script, so one scan at
+   startup finds no image data yet. Each data file calls __jilanFix on load,
+   and this poll re-scans until every asset has been assembled. */
+var jilanPoll=setInterval(function(){scan(document);if(Object.keys(A).length>=Object.keys(T).length)clearInterval(jilanPoll);},150);
+setTimeout(function(){clearInterval(jilanPoll);},180000);
+window.addEventListener('load',function(){scan(document);});
+new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='attributes'){assemble();fixEl(m.target);}m.addedNodes.forEach(function(n){if(n.nodeType===1)scan(n);});});}).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src','poster','href']});
 })();
 </script>
-<script async src="/assets-data-1.js"></script><script async src="/assets-data-2.js"></script><script async src="/assets-data-3.js"></script><script async src="/assets-data-4.js"></script><script async src="/assets-data-5.js"></script><script async src="/assets-data-6.js"></script><script async src="/assets-data-7.js"></script><script async src="/assets-data-8.js"></script><script async src="/assets-data-9.js"></script><script async src="/assets-data-10.js"></script><script async src="/assets-data-11.js"></script><script async src="/assets-data-12.js"></script><script async src="/assets-data-13.js"></script><script async src="/assets-data-14.js"></script><script async src="/assets-data-15.js"></script><script async src="/assets-data-16.js"></script><script async src="/assets-data-17.js"></script><script async src="/assets-data-18.js"></script></body>
+<script async fetchpriority="high" src="/assets-data-1.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-2.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-3.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-4.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-5.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-6.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-7.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-8.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-9.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-10.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-11.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-12.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-13.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-14.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-15.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-16.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-17.js" onload="window.__jilanFix&&window.__jilanFix()"></script><script async src="/assets-data-18.js" onload="window.__jilanFix&&window.__jilanFix()"></script></body>
 </html>
