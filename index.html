@@ -900,6 +900,35 @@ pre,code{max-width:100%;overflow-x:auto}
   #heroText{min-height:256px}
   .hero h1{font-size:1.85rem}
 }
+
+/* Mobile hero: same width/height/position on every slide (30 Dec 2026).
+   Fixed heights (not minimums) for pill, heading, text, image chip,
+   buttons and controls, so slide change cannot move anything up/down.
+   Heading reserves 3 lines, paragraph 3-4 lines: longest slide fits,
+   shortest slide leaves the reserved space empty instead of shifting. */
+@media (max-width:640px){
+  .hero-pill{height:40px;min-height:40px;width:100%;max-width:360px;white-space:nowrap;overflow:hidden;flex:none}
+  .hero-pill #heroIndustry{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #heroText{height:240px;min-height:240px;overflow:hidden;flex:none}
+  .hero h1{height:3.42em;flex:none;overflow:hidden}
+  .hero-sub{height:4.8em;flex:none;overflow:hidden}
+  .hero-media{width:100%;flex:none}
+  .hero-frame{width:100%}
+  .hero-chip{height:70px;min-height:70px;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+  .hero-chip strong,.hero-chip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hero-ctas{height:114px;min-height:114px;flex:none;align-content:flex-start}
+  .hero-ctas .btn{height:52px;min-height:52px}
+  .carousel-controls{height:48px;min-height:48px;flex:none}
+  .fade-swap.out{transform:none}
+}
+@media (max-width:400px){
+  #heroText{height:242px;min-height:242px}
+  .hero-sub{height:6.4em}
+}
+@media (min-width:501px) and (max-width:640px){
+  #heroText{height:198px;min-height:198px}
+  .hero h1{height:2.28em}
+}
 </style>
 <script type="application/ld+json" id="faqSchemaStatic">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://www.jilansoft.com/#faq", "mainEntity": [{"@type": "Question", "name": "Do you also work with small businesses or startups?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. For startups and small businesses, we can build scalable digital products."}}, {"@type": "Question", "name": "Can you build an online store for my business?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Get an e-commerce store using Shopify, WordPress, or a custom-coded solution, with features like product management, secure checkout, and order tracking."}}, {"@type": "Question", "name": "Can you build custom software for my business?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Get fully custom software solutions such as CRMs, inventory systems, POS systems, ERP systems, and business dashboards tailored to your specific workflow."}}, {"@type": "Question", "name": "How long does a project take?", "acceptedAnswer": {"@type": "Answer", "text": "Project timelines depend on complexity. A basic website may take 1 week, while advanced systems like dashboards or custom software may take 3–4 weeks or more."}}, {"@type": "Question", "name": "How do I get a quote for my project?", "acceptedAnswer": {"@type": "Answer", "text": "Send a short description of what you need through the Request a Quote page, WhatsApp or email. We will discuss your requirements and prepare a scoped quotation for your approval before any work begins. Every quotation is prepared for your specific scope."}}]}</script>
 </head>
@@ -1048,7 +1077,7 @@ pre,code{max-width:100%;overflow-x:auto}
   <div class="wrap">
     <div class="section-head">
       <p class="kicker">Our Core Solutions</p>
-      <h2>Technology solutions built around your business</h2>
+      <h2>Our Technology Services</h2>
       <p class="lead">Services are organized into three core areas, so it is clear what your business can get.</p>
     </div>
     <div class="core-list">
