@@ -1,3 +1,6 @@
 {
-  "rewrites": [{ "source": "/((?!robots\\.txt|sitemap\\.xml|assets/|assets-data-).*)", "destination": "/index.html" }]
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist-out",
+  "cleanUrls": false,
+  "trailingSlash": true
 }
