@@ -2245,7 +2245,7 @@ document.querySelectorAll("form[data-form]").forEach(function(form){
       if(!res.ok){ throw new Error("EmailJS request failed"); }
       trackEvent(form.getAttribute("data-form") + "_form_send", "emailjs");
       status.classList.add("success");
-      status.textContent = "Thank you — your enquiry has been sent. We will get back to you soon.";
+      status.textContent = "Thank you — your enquiry has been sent.";
       form.reset();
       form.querySelectorAll(".js-service-select, .js-product-select").forEach(function(s){ syncOtherField(s); });
       sendBtn.disabled = false;
