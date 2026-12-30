@@ -1,1 +1,1 @@
-/* Superseded by the current website build; not loaded by index.html. */
+// Replaced by the static build on 30 Dec 2026. Assets now live in assets/.
