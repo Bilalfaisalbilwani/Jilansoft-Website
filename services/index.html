@@ -899,6 +899,35 @@ pre,code{max-width:100%;overflow-x:auto}
   #heroText{min-height:256px}
   .hero h1{font-size:1.85rem}
 }
+
+/* Mobile hero: same width/height/position on every slide (30 Dec 2026).
+   Fixed heights (not minimums) for pill, heading, text, image chip,
+   buttons and controls, so slide change cannot move anything up/down.
+   Heading reserves 3 lines, paragraph 3-4 lines: longest slide fits,
+   shortest slide leaves the reserved space empty instead of shifting. */
+@media (max-width:640px){
+  .hero-pill{height:40px;min-height:40px;width:100%;max-width:360px;white-space:nowrap;overflow:hidden;flex:none}
+  .hero-pill #heroIndustry{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #heroText{height:240px;min-height:240px;overflow:hidden;flex:none}
+  .hero h1{height:3.42em;flex:none;overflow:hidden}
+  .hero-sub{height:4.8em;flex:none;overflow:hidden}
+  .hero-media{width:100%;flex:none}
+  .hero-frame{width:100%}
+  .hero-chip{height:70px;min-height:70px;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+  .hero-chip strong,.hero-chip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hero-ctas{height:114px;min-height:114px;flex:none;align-content:flex-start}
+  .hero-ctas .btn{height:52px;min-height:52px}
+  .carousel-controls{height:48px;min-height:48px;flex:none}
+  .fade-swap.out{transform:none}
+}
+@media (max-width:400px){
+  #heroText{height:242px;min-height:242px}
+  .hero-sub{height:6.4em}
+}
+@media (min-width:501px) and (max-width:640px){
+  #heroText{height:198px;min-height:198px}
+  .hero h1{height:2.28em}
+}
 </style>
 </head>
 <body>
@@ -979,20 +1008,20 @@ pre,code{max-width:100%;overflow-x:auto}
   <section class="page-hero"><div class="wrap">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Services</span></nav>
     <p class="kicker" style="color:#8fc2ff">Services</p>
-    <h1 tabindex="-1">Technology solutions built around your business</h1>
-    <p class="lead">One focused technology company, organized into three core service areas and eleven services. Start with the area that matches your goal, explore the individual service, then request a quote for a scope prepared around your business.</p>
+    <h1 tabindex="-1">Our Technology Services</h1>
+    <p class="lead">One company, organized into three core service areas. Start with the area that matches your goal, explore the individual service, then request a quote for a scope prepared around your business.</p>
     <div class="hero-actions"><a class="btn btn-light" href="/request-a-quote/">Request a Quote</a><a class="btn btn-outline-light" href="/contact/">Contact Us</a></div>
   </div></section>
   <section><div class="wrap"><div class="svc-area"><div class="svc-area-grid">
       <div><span class="core-num" aria-hidden="true">01</span><h2 style="margin-top:14px">Web &amp; E-commerce Solutions</h2><p class="lead">For businesses that need a professional presence and an online store. Websites and online stores that present your brand, organize products clearly and include inquiry and buying options for phones, tablets and desktop screens.</p>
       <p><a class="text-link" href="/request-a-quote/">Start Your Project <span aria-hidden="true">→</span></a></p></div>
-      <div class="svc-panels"><a class="svc-panel" href="/services/shopify-ecommerce/"><span><h3>Shopify &amp; E-commerce</h3><p>Store setup, theme customization, collections and product pages.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/website-development/"><span><h3>Website Development</h3><p>Responsive websites structured around your services and inquiry routes.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/wordpress-development/"><span><h3>WordPress Development</h3><p>WordPress websites you can update yourself.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/landing-pages-business-websites/"><span><h3>Landing Pages &amp; Business Websites</h3><p>Focused pages for one offer, service or audience, with an inquiry option.</p></span><span class="arrow" aria-hidden="true">→</span></a></div></div></div><div class="svc-area"><div class="svc-area-grid">
-      <div><span class="core-num" aria-hidden="true">02</span><h2 style="margin-top:14px">Software &amp; Business Systems</h2><p class="lead">For organizations whose operations have outgrown spreadsheets and manual processes. Practical software and connected systems that support how your team actually works.</p>
+      <div class="svc-panels"><a class="svc-panel" href="/services/shopify-ecommerce/"><span><h3>Shopify &amp; E-commerce</h3><p>Store setup, theme customization, collections and product pages.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/website-development/"><span><h3>Website Development</h3><p>Responsive websites structured around your services and inquiry routes.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/wordpress-development/"><span><h3>WordPress Development</h3><p>WordPress setup, pages and content you control.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/landing-pages-business-websites/"><span><h3>Landing Pages &amp; Business Websites</h3><p>Simple business pages that explain your offer and bring inquiries.</p></span><span class="arrow" aria-hidden="true">→</span></a></div></div></div><div class="svc-area"><div class="svc-area-grid">
+      <div><span class="core-num" aria-hidden="true">02</span><h2 style="margin-top:14px">Software &amp; Business Systems</h2><p class="lead">Practical business software for accounts, stock, orders, invoices, purchases, cash and reports, replacing spreadsheets and manual registers.</p>
       <p><a class="text-link" href="/request-a-quote/">Start Your Project <span aria-hidden="true">→</span></a></p></div>
       <div class="svc-panels"><a class="svc-panel" href="/services/custom-software-development/"><span><h3>Custom Software Development</h3><p>Software planned around your requirements, built in reviewable stages.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/business-software/"><span><h3>Business Software</h3><p>Practical accounting and operational software, with a demo before you decide.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/erp-business-management-systems/"><span><h3>ERP &amp; Business Management Systems</h3><p>Software for orders, stock, accounts and business records.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/odoo-erp/"><span><h3>Odoo ERP Services</h3><p>Odoo setup and configuration, custom modules and data migration.</p></span><span class="arrow" aria-hidden="true">→</span></a></div></div></div><div class="svc-area"><div class="svc-area-grid">
       <div><span class="core-num" aria-hidden="true">03</span><h2 style="margin-top:14px">Digital Experience, Store Operations &amp; Support</h2><p class="lead">For businesses that already have a website or store — better experience, maintenance and support for specific updates and small issues, and store operations help within an agreed scope.</p>
       <p><a class="text-link" href="/request-a-quote/">Start Your Project <span aria-hidden="true">→</span></a></p></div>
-      <div class="svc-panels"><a class="svc-panel" href="/services/ecommerce-store-management/"><span><h3>E-commerce Store Management</h3><p>Changes, new elements, and banner, photo or listing issues on Shopify, WordPress or coded stores.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/website-maintenance-support/"><span><h3>Website Maintenance &amp; Support</h3><p>Specific updates and small issues, as one-time work or a monthly arrangement with an agreed scope.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/ui-ux-design/"><span><h3>UI/UX Design</h3><p>Clearer journeys and calmer interfaces for websites, stores and software.</p></span><span class="arrow" aria-hidden="true">→</span></a></div></div></div>
+      <div class="svc-panels"><a class="svc-panel" href="/services/ecommerce-store-management/"><span><h3>E-commerce Store Management</h3><p>Changes, new elements, and banner, photo or listing issues on Shopify, WordPress or coded stores.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/website-maintenance-support/"><span><h3>Website Maintenance &amp; Support</h3><p>Specific updates and small issues, as one-time work or a monthly arrangement with an agreed scope.</p></span><span class="arrow" aria-hidden="true">→</span></a><a class="svc-panel" href="/services/ui-ux-design/"><span><h3>UI/UX Design</h3><p>Simple, professional design for a better user experience.</p></span><span class="arrow" aria-hidden="true">→</span></a></div></div></div>
     <div class="detail-cols" style="margin-top:20px">
       <div class="detail-box tint"><h2>Not sure which service fits?</h2><p style="color:var(--muted)">Tell us what you would like to build or improve, and we will prepare a clear quotation for your approval.</p><p><a class="btn btn-primary" href="/request-a-quote/">Request a Quote</a></p></div>
       <div class="detail-box"><h2>Ready-made software instead?</h2><p style="color:var(--muted)">Explore four software products — school management, hospital management, and desktop and browser-based accounting — and request a demo before you decide.</p><p style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-ghost" href="/software-products/">Explore Software Products</a><a class="btn btn-ghost" href="/packages/">View Packages</a></p></div>
