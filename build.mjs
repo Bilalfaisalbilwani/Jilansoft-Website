@@ -10,7 +10,7 @@ for (const name of readdirSync(".")) {
   cpSync(name, join(out, name), { recursive: true });
 }
 mkdirSync(join(out, "assets"), { recursive: true });
-const removedAssets = new Set(["asset-57.webp.b64","asset-58.webp.b64","asset-61.webp.b64","asset-62.webp.b64"]);
+const removedAssets = new Set(["asset-57.webp.b64","asset-58.webp.b64","asset-61.webp.b64","asset-62.webp.b64","asset-47.webp.b64"]);
 const assetFiles = readdirSync("assets-src").filter((n) => !removedAssets.has(n));
 for (const name of assetFiles) {
   if (name.endsWith(".b64")) {
