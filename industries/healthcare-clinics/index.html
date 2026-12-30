@@ -900,6 +900,35 @@ pre,code{max-width:100%;overflow-x:auto}
   #heroText{min-height:256px}
   .hero h1{font-size:1.85rem}
 }
+
+/* Mobile hero: same width/height/position on every slide (30 Dec 2026).
+   Fixed heights (not minimums) for pill, heading, text, image chip,
+   buttons and controls, so slide change cannot move anything up/down.
+   Heading reserves 3 lines, paragraph 3-4 lines: longest slide fits,
+   shortest slide leaves the reserved space empty instead of shifting. */
+@media (max-width:640px){
+  .hero-pill{height:40px;min-height:40px;width:100%;max-width:360px;white-space:nowrap;overflow:hidden;flex:none}
+  .hero-pill #heroIndustry{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #heroText{height:240px;min-height:240px;overflow:hidden;flex:none}
+  .hero h1{height:3.42em;flex:none;overflow:hidden}
+  .hero-sub{height:4.8em;flex:none;overflow:hidden}
+  .hero-media{width:100%;flex:none}
+  .hero-frame{width:100%}
+  .hero-chip{height:70px;min-height:70px;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+  .hero-chip strong,.hero-chip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hero-ctas{height:114px;min-height:114px;flex:none;align-content:flex-start}
+  .hero-ctas .btn{height:52px;min-height:52px}
+  .carousel-controls{height:48px;min-height:48px;flex:none}
+  .fade-swap.out{transform:none}
+}
+@media (max-width:400px){
+  #heroText{height:242px;min-height:242px}
+  .hero-sub{height:6.4em}
+}
+@media (min-width:501px) and (max-width:640px){
+  #heroText{height:198px;min-height:198px}
+  .hero h1{height:2.28em}
+}
 </style>
 <script type="application/ld+json" id="faqSchemaStatic">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://www.jilansoft.com/industries/healthcare-clinics/#faq", "mainEntity": [{"@type": "Question", "name": "What does the hospital software include?", "acceptedAnswer": {"@type": "Answer", "text": "It includes In-Patient admission, advance receiving, private and corporate billing, room status and income statements; Out-Patient general and consultant OPD, laboratory, X-ray and ultrasound, discounts and refunds; and reports including in-patient summary, admission register, room statistics, master report and income/expenses summary. Capabilities are confirmed with you during a demo against your facility's requirements."}}, {"@type": "Question", "name": "Can patients see doctors and services?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Doctors, services and timings can be shown clearly on the website."}}, {"@type": "Question", "name": "Can patients ask on WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A WhatsApp button can be added so patients can message the clinic directly."}}, {"@type": "Question", "name": "'+esc(f[0])+'", "acceptedAnswer": {"@type": "Answer", "text": "'+esc(f[1])+'"}}]}</script>
 </head>

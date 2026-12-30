@@ -900,6 +900,35 @@ pre,code{max-width:100%;overflow-x:auto}
   #heroText{min-height:256px}
   .hero h1{font-size:1.85rem}
 }
+
+/* Mobile hero: same width/height/position on every slide (30 Dec 2026).
+   Fixed heights (not minimums) for pill, heading, text, image chip,
+   buttons and controls, so slide change cannot move anything up/down.
+   Heading reserves 3 lines, paragraph 3-4 lines: longest slide fits,
+   shortest slide leaves the reserved space empty instead of shifting. */
+@media (max-width:640px){
+  .hero-pill{height:40px;min-height:40px;width:100%;max-width:360px;white-space:nowrap;overflow:hidden;flex:none}
+  .hero-pill #heroIndustry{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #heroText{height:240px;min-height:240px;overflow:hidden;flex:none}
+  .hero h1{height:3.42em;flex:none;overflow:hidden}
+  .hero-sub{height:4.8em;flex:none;overflow:hidden}
+  .hero-media{width:100%;flex:none}
+  .hero-frame{width:100%}
+  .hero-chip{height:70px;min-height:70px;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+  .hero-chip strong,.hero-chip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hero-ctas{height:114px;min-height:114px;flex:none;align-content:flex-start}
+  .hero-ctas .btn{height:52px;min-height:52px}
+  .carousel-controls{height:48px;min-height:48px;flex:none}
+  .fade-swap.out{transform:none}
+}
+@media (max-width:400px){
+  #heroText{height:242px;min-height:242px}
+  .hero-sub{height:6.4em}
+}
+@media (min-width:501px) and (max-width:640px){
+  #heroText{height:198px;min-height:198px}
+  .hero h1{height:2.28em}
+}
 </style>
 <script type="application/ld+json" id="faqSchemaStatic">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://www.jilansoft.com/industries/real-estate/#faq", "mainEntity": [{"@type": "Question", "name": "Can each inquiry show which property it concerns?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Inquiry routes can be attached to individual listings so your team knows exactly what the buyer is asking about."}}, {"@type": "Question", "name": "Can customers see property photos and details?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Photos, price, location and other details can be shown on each property page."}}, {"@type": "Question", "name": "Can customers ask about a property on WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A WhatsApp button can be added so customers can ask about any property."}}, {"@type": "Question", "name": "Can we add new properties ourselves?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. New properties can be added, and we can show you how to do it yourself."}}, {"@type": "Question", "name": "Can properties be shown by area?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Properties can be organized by area so customers find them easily."}}, {"@type": "Question", "name": "Can customers send an inquiry from the website?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. An inquiry form can be added so customers can contact you from the website."}}, {"@type": "Question", "name": "'+esc(f[0])+'", "acceptedAnswer": {"@type": "Answer", "text": "'+esc(f[1])+'"}}]}</script>
 </head>
