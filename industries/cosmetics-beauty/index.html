@@ -862,6 +862,44 @@ pre,code{max-width:100%;overflow-x:auto}
   .carousel-controls{order:5}
   .visually-hidden{order:6}
 }
+
+/* Mobile hero fix (30 Dec 2026): heading clear of header, no big empty gap */
+@media (max-width:640px){
+  .hero{padding:18px 0 24px}
+  .hero-grid{gap:18px}
+  #heroText{min-height:262px;display:flex;flex-direction:column;justify-content:flex-start}
+  .hero h1{margin:12px 0 10px}
+  .hero-ctas{padding-right:0}
+}
+@media (max-width:400px){
+  #heroText{min-height:282px}
+}
+
+/* Mobile layout fix (30 Dec 2026): hero text clear of sticky header, no empty
+   gap, image card uncovered (badge small on top, chip below the image),
+   buttons/controls clear of the WhatsApp float. Mobile only. */
+@media (max-width:640px){
+  .hero{padding:20px 0 28px}
+  .hero-grid{gap:16px}
+  .hero-pill{min-height:36px}
+  #heroText{min-height:238px;display:flex;flex-direction:column;justify-content:flex-start}
+  .hero h1{font-size:clamp(1.9rem,8.6vw,2.3rem);margin:12px 0 10px}
+  .hero-sub{margin-bottom:0}
+  .hero-media{display:flex;flex-direction:column}
+  .hero-frame{aspect-ratio:4/3;border-radius:18px}
+  .hero-badge{top:10px;right:10px;font-size:.72rem;padding:5px 10px}
+  .hero-chip{position:static;max-width:none;min-height:0;margin-top:10px;padding:10px 14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22)}
+  .hero-chip strong{font-size:.95rem}
+  .hero-ctas{gap:10px;padding-right:0}
+  .hero-ctas .btn{flex:1 1 100%;min-height:52px}
+  .carousel-controls{gap:10px;padding-right:70px}
+  section{padding:36px 0}
+  .section-head{margin-bottom:22px}
+}
+@media (max-width:400px){
+  #heroText{min-height:256px}
+  .hero h1{font-size:1.85rem}
+}
 </style>
 <script type="application/ld+json" id="faqSchemaStatic">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://www.jilansoft.com/industries/cosmetics-beauty/#faq", "mainEntity": [{"@type": "Question", "name": "Can shades, sizes and variants be presented clearly?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Variants such as shade or size can be structured on product pages so customers can choose clearly. The exact setup depends on your platform and range, confirmed during planning."}}, {"@type": "Question", "name": "We sell through social media already. Why a store?", "acceptedAnswer": {"@type": "Answer", "text": "A store gives your business its own place online. Products stay organized with prices and details, and customers can order through a proper checkout."}}, {"@type": "Question", "name": "Can customers order through WhatsApp from the store?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the store can include a WhatsApp button so customers can ask about a product or place an order."}}, {"@type": "Question", "name": "Can I add new perfumes and gift sets myself?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. New perfumes, attars and gift sets can be added to the store, and we can show you how to update products, prices and photos yourself."}}, {"@type": "Question", "name": "Can the store take Cash on Delivery orders?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The store can be set up to take Cash on Delivery orders, so customers can pay when their order is delivered."}}, {"@type": "Question", "name": "'+esc(f[0])+'", "acceptedAnswer": {"@type": "Answer", "text": "'+esc(f[1])+'"}}]}</script>
 </head>
